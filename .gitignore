@@ -1,0 +1,7 @@
+research/certs/
+*.xml
+*.pcap
+node_modules/
+.env
+cobbled.json
+cobbledPretty.json
